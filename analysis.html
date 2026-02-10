@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interaction Analysis – Norman vs. GOMS</title>
+  <style>
+    /* Strictly following Lab 01 CSS rules: only colors and fonts */
+    body {
+      font-family: Arial, sans-serif;
+      color: #333;
+      background-color: #f9f9f9;
+    }
+    header {
+      background-color: #2c3e50;
+      color: white;
+    }
+    .norman-goms-match {
+      background-color: #fff3cd; /* Amber for matching concepts */
+    }
+    th {
+      background-color: #e2e2e2;
+    }
+    caption {
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Interaction Analysis</h1>
+    <p>Evaluating User Interaction Models: Norman (1988) vs. GOMS (1983)</p>
+  </header>
+
+  <nav aria-label="Primary navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="analysis.html" aria-current="page">Interaction Analysis</a></li>
+      <li><a href="norman2klm.html">Norman–GOMS–KLM</a></li>
+      <li><a href="assignment01.html">Lab 01 Rules</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Norman vs. GOMS Comparison: The Wi-Fi Toggle Case</h2>
+      <p>Based on <strong>Dix et al., Human–Computer Interaction (Ch. 12)</strong>, this table analyzes how different models handle a routine task like enabling Wi-Fi on a modern smartphone.</p>
+
+      <table border="1">
+        <caption>Comparison of Norman’s Action Cycle and GOMS Concepts</caption>
+        <thead>
+          <tr>
+            <th scope="col">Norman’s Stage</th>
+            <th scope="col">Task Step (iPhone/Samsung)</th>
+            <th scope="col">GOMS Component</th>
+            <th scope="col">Alignment Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="norman-goms-match">
+            <th scope="row">Goal (The Intention)</th>
+            <td>"I want to connect to the internet."</td>
+            <td><strong>GOAL:</strong> Enable-Wi-Fi</td>
+            <td>✅ Direct Match</td>
+          </tr>
+          <tr class="norman-goms-match">
+            <th scope="row">Plan (Action Sequence)</th>
+            <td>Deciding to swipe down for Quick Settings.</td>
+            <td><strong>METHOD:</strong> Swipe + Tap</td>
+            <td>✅ Conceptual Match</td>
+          </tr>
+          <tr>
+            <th scope="row">Specify (Identify Action)</th>
+            <td>Locating the Wi-Fi icon visually.</td>
+            <td><em>Not Explicitly Modeled</em></td>
+            <td>❌ GOMS assumes knowledge</td>
+          </tr>
+          <tr class="norman-goms-match">
+            <th scope="row">Execute (Physical Act)</th>
+            <td>Physical finger tap on the screen.</td>
+            <td><strong>OPERATOR:</strong> Tap [K]</td>
+            <td>✅ Direct Match</td>
+          </tr>
+          <tr>
+            <th scope="row">Perceive &amp; Evaluate</th>
+            <td>Seeing the icon turn blue.</td>
+            <td><em>Outside GOMS Scope</em></td>
+            <td>❌ Evaluation Gulf</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>Theoretical Insight: Closing the Gulfs</h2>
+      <article>
+        <h3>The Gulf of Execution</h3>
+        <p>In our Wi-Fi example, if the user doesn't know they need to swipe down, there is a large <strong>Gulf of Execution</strong>. GOMS helps measure how long it takes once the user knows the method, but Norman's model helps us identify why the user might get stuck.</p>
+      </article>
+      
+      <article>
+        <h3>The Who Paid Problem</h3>
+        <p>As discussed in class, complex interactions (like splitting a bill) require multiple cycles of Norman's model because the "Goal" changes based on the "Evaluation" of the previous step. GOMS is less effective here because it struggles with non-routine planning.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Interaction Design Lab. <a href="index.html">Return to Dashboard</a></p>
+  </footer>
+
+</body>
+</html>
